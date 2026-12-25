@@ -11,23 +11,30 @@ self-hosted infrastructure. Own your bytes, your keys, and your servers.
 
 Back up photos & videos securely — full-resolution media with no compression, every EXIF field intact, RAW and pro formats, and byte-level integrity checks before anything leaves the device. A local server on your LAN or zero-knowledge encrypted StealthCloud, QR-paired sync & restore across devices, duplicate cleanup, and tamper-evident Certified Photos (content/EXIF hashes + blockchain). Web3 Album cNFTs mint to *your* wallet — the service only pays fees.
 
-- [Google Play](https://play.google.com/store/apps/details?id=com.photosync.app) · App Store — coming soon · Solana Mobile dApp Store (`com.photolynk.solana`) · [Desktop server releases](https://github.com/viktorvishyn369/PhotoLynk-iOS-Android/releases)
+- [Google Play](https://play.google.com/store/apps/details?id=com.photosync.app) · [App Store — vote for iOS](https://stealthlynk.io/#photolynk) · Solana Mobile dApp Store (`com.photolynk.solana`) · [Desktop server releases](https://github.com/viktorvishyn369/PhotoLynk-iOS-Android/releases)
 
 ### PaceSeeker — Released
 <img src="images/logo_paceseeker.png" alt="PaceSeeker" width="64">
 
 Self-custodial auto-trading for Solana, built for Solana Mobile. Three strategies: **DEX arbitrage** (Raydium, Orca, Meteora via Jupiter), **CEX arbitrage** across 7 exchanges, and a **DCA AI** with 37 indicators, a daily macro overlay, and self-learning adaptive weights. Simulate risk-free in SIM mode, then optionally go LIVE with biometric-gated session keys — your keys never leave the device. Daily loss caps, slippage guards, 24h expiring session wallet; DEX trades take a 10% performance fee on net profit only.
 
-- [Google Play](https://play.google.com/store/apps/details?id=com.stealthlynk.paceseeker) · App Store — coming soon · Solana Mobile dApp Store (`com.stealthlynk.paceseeker`)
+- [Google Play](https://play.google.com/store/apps/details?id=com.stealthlynk.paceseeker) · [App Store — vote for iOS](https://stealthlynk.io/#paceseeker) · Solana Mobile dApp Store (`com.stealthlynk.paceseeker`)
 
-### Blipp — Coming Soon
+### Blipp — Released
 <img src="images/logo_blipp.png" alt="Blipp" width="64">
 
 A voice companion that runs entirely on your phone: on-device language model (Qwen), offline Whisper speech recognition, and Kokoro/Piper voices — recognition, reasoning and speech synthesis all happen on-device. Wake/sleep phrases, multilingual replies, barge-in interruptions, voice tools (weather, web search, apps, alarms, calling), and a changeable avatar. Cloud models (OpenAI, Anthropic, Gemini and more) are strictly opt-in bring-your-own-key. Optional Solana wallet connect via Mobile Wallet Adapter; your avatar can be published as a cNFT you own — always behind explicit confirmation.
 
-- Google Play — coming soon · App Store — coming soon · Solana Mobile dApp Store — coming soon
+- [Google Play](https://play.google.com/store/apps/details?id=ai.blipp) · [App Store — vote for iOS](https://stealthlynk.io/#blipp) · Solana Mobile dApp Store (`ai.blipp.solana`)
 
-> One paid plan in any StealthLynk app covers them all on your linked account — a Blipp One subscription unlocks PaceSeeker and a 100 GB PhotoLynk plan. Same 7-day trial, 3-day grace, and time-stacking rules everywhere.
+### YieldLynk — Coming Soon
+<img src="images/logo_yieldlynk.png" alt="YieldLynk" width="64">
+
+Self-custodial Solana yield orchestration. Answer five questions, get an audited allocation plan across staking and lending — liquid staking (JitoSOL, mSOL, JupSOL, INF), native validator delegation, farm-free Kamino Earn vaults, and guarded leverage loops with LTV caps and auto-deleverage. Every route is verified before signing; deploy through your own wallet or a biometric-gated session vault — your keys never leave the device.
+
+- Google Play — coming soon (`com.stealthlynk.yieldlynk`) · App Store — coming soon · Solana Mobile dApp Store — coming soon (`com.stealthlynk.yieldlynk`)
+
+> One paid plan in any StealthLynk app covers them all on your linked account — a Blipp One subscription unlocks PaceSeeker, YieldLynk and a 100 GB PhotoLynk plan. Same 7-day trial, 3-day grace, and time-stacking rules everywhere.
 
 **PhotoLynk Server / Desktop Tray** — self-hosted backup server on your local network — Pi, NAS, or desktop. Public bundle: [`Server-Public`](https://github.com/viktorvishyn369/Server-Public)
 
@@ -51,7 +58,7 @@ A voice companion that runs entirely on your phone: on-device language model (Qw
 | [`Server-Public`](https://github.com/viktorvishyn369/Server-Public) | public | Self-host bundle: desktop tray, public pages, policy documents |
 | [`PhotoLynk-iOS-Android`](https://github.com/viktorvishyn369/PhotoLynk-iOS-Android) | public | PhotoLynk desktop **releases** + early snapshot |
 | [`PhotoLynk-SolanaMobile`](https://github.com/viktorvishyn369/PhotoLynk-SolanaMobile) | public | Early Solana Mobile build (archived) |
-| `Server`, `PhotoLynk`, `PaceSeeker`, `Blipp`, `nft-service` | private | Production codebase |
+| `Server`, `PhotoLynk`, `PaceSeeker`, `Blipp`, `YieldLynk`, `nft-service` | private | Production codebase |
 
 ## Links
 
@@ -85,11 +92,12 @@ Back up photos/videos to a local server or StealthCloud, and restore on any phon
 
 The PhotoLynk mobile app backs up to a local server on your LAN or to zero-knowledge StealthCloud, and restores on any phone with the same credentials.
 
-**Android (Google Play) and Solana Mobile dApp Store are live.** iOS is coming soon — it will use App Store–compliant in-app purchases instead of on-chain payments.
+**Android (Google Play) and Solana Mobile dApp Store are live.** iOS is coming soon — [vote for the App Store release](https://stealthlynk.io/#photolynk); it will use App Store–compliant in-app purchases instead of on-chain payments.
 
 Store links:
 - Android (Google Play): [Download PhotoLynk](https://play.google.com/store/apps/details?id=com.photosync.app)
 - Solana Mobile dApp Store: `solanadappstore://details?id=com.photolynk.solana`
+- iOS (App Store): [Vote for the iOS launch](https://stealthlynk.io/#photolynk)
 
 ---
 
