@@ -11,7 +11,7 @@ self-hosted infrastructure. Own your bytes, your keys, and your servers.
 
 Back up photos & videos securely — full-resolution media with no compression, every EXIF field intact, RAW and pro formats, and byte-level integrity checks before anything leaves the device. A local server on your LAN or zero-knowledge encrypted StealthCloud, QR-paired sync & restore across devices, duplicate cleanup, and tamper-evident Certified Photos (content/EXIF hashes + blockchain). Web3 Album cNFTs mint to *your* wallet — the service only pays fees.
 
-- [Google Play](https://play.google.com/store/apps/details?id=com.photosync.app) · [App Store — vote for iOS](https://stealthlynk.io/#photolynk) · Solana Mobile dApp Store (`com.photolynk.solana`) · [Desktop server releases](https://github.com/viktorvishyn369/PhotoLynk-iOS-Android/releases)
+- [Google Play](https://play.google.com/store/apps/details?id=com.photosync.app) · [App Store — vote for iOS](https://stealthlynk.io/#photolynk) · Solana Mobile dApp Store (`com.photolynk.solana`) · [Desktop server releases](https://github.com/viktorvishyn369/PhotoLynk-PoC-v1/releases)
 
 ### PaceSeeker — Released
 <img src="images/logo_paceseeker.png" alt="PaceSeeker" width="64">
@@ -56,9 +56,10 @@ Self-custodial Solana yield orchestration. Answer five questions, get an audited
 | Repo | Visibility | Purpose |
 |---|---|---|
 | [`Server-Public`](https://github.com/viktorvishyn369/Server-Public) | public | Self-host bundle: desktop tray, public pages, policy documents |
-| [`PhotoLynk-iOS-Android`](https://github.com/viktorvishyn369/PhotoLynk-iOS-Android) | public | PhotoLynk desktop **releases** + early snapshot |
-| [`PhotoLynk-SolanaMobile`](https://github.com/viktorvishyn369/PhotoLynk-SolanaMobile) | public | Early Solana Mobile build (archived) |
-| `Server`, `PhotoLynk`, `PaceSeeker`, `Blipp`, `YieldLynk`, `nft-service` | private | Production codebase |
+| [`PhotoLynk-PoC-v1`](https://github.com/viktorvishyn369/PhotoLynk-PoC-v1) | public | Proof-of-concept snapshot — hosts the desktop **releases** |
+| [`stealthlynk-website`](https://github.com/viktorvishyn369/stealthlynk-website) | public | Company website source |
+| [`viktorvishyn369.github.io`](https://github.com/viktorvishyn369/viktorvishyn369.github.io) | public | Signed remote-config mirror |
+| `Server`, `PhotoLynk`, `PaceSeeker`, `Blipp`, `YieldLynk`, `nft-service`, `stealthlynk-ops`, `photolynk-state` | private | Production codebase |
 
 ## Links
 
@@ -106,7 +107,7 @@ Store links:
 ### Option A: Local Backup (Home Wi‑Fi / LAN)
 
 1. Download the **PhotoLynk Server** app for your platform from **GitHub Releases**:
-   - https://github.com/viktorvishyn369/PhotoLynk-iOS-Android/releases
+   - https://github.com/viktorvishyn369/PhotoLynk-PoC-v1/releases
 
 2. Install it and run it.
    - It runs in your system tray / menu bar.
@@ -133,7 +134,7 @@ If you choose **StealthCloud**, you do not need to download/install the server a
 ## Install Options
 
 The supported self-host path is the packaged desktop app from
-[Releases](https://github.com/viktorvishyn369/PhotoLynk-iOS-Android/releases) —
+[Releases](https://github.com/viktorvishyn369/PhotoLynk-PoC-v1/releases) —
 it bundles the complete backup server and tray for macOS, Windows, and Linux.
 
 The self-host path is local-network only — the server and your phone talk on
