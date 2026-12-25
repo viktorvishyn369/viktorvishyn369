@@ -705,7 +705,7 @@ A voice companion that runs entirely on your phone: on-device language model (Qw
 
 Self-custodial Solana yield orchestration. Answer five questions, get an audited allocation plan across staking and lending — liquid staking (JitoSOL, mSOL, JupSOL, INF), native validator delegation, farm-free Kamino Earn vaults, and guarded leverage loops with LTV caps and auto-deleverage. Every route is verified before signing; deploy through your own wallet or a biometric-gated session vault — your keys never leave the device.
 
-- Google Play — coming soon (`com.stealthlynk.yieldlynk`) · [App Store — coming soon](https://stealthlynk.io/#products) · Solana Mobile dApp Store — coming soon (`com.stealthlynk.yieldlynk`)
+- Google Play — coming soon (`com.stealthlynk.yieldlynk`) · [App Store — vote for iOS](https://stealthlynk.io/#products) · Solana Mobile dApp Store — coming soon (`com.stealthlynk.yieldlynk`)
 
 > One paid plan in any StealthLynk app covers them all on your linked account — a Blipp One subscription unlocks PaceSeeker, YieldLynk and a 100 GB PhotoLynk plan. Same 7-day trial, 3-day grace, and time-stacking rules everywhere.
 
