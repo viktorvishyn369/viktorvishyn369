@@ -13,60 +13,8 @@ Back up photos & videos securely — full-resolution media with no compression, 
 
 - [Google Play](https://play.google.com/store/apps/details?id=com.photosync.app) · [App Store — vote for iOS](https://stealthlynk.io/#photolynk) · Solana Mobile dApp Store (`com.photolynk.solana`) · [Desktop server releases](https://github.com/viktorvishyn369/PhotoLynk-PoC-v1/releases)
 
-### PaceSeeker — Released
-<img src="images/logo_paceseeker.png" alt="PaceSeeker" width="64">
-
-Self-custodial auto-trading for Solana, built for Solana Mobile. Three strategies: **DEX arbitrage** (Raydium, Orca, Meteora via Jupiter), **CEX arbitrage** across 7 exchanges, and a **DCA AI** with 37 indicators, a daily macro overlay, and self-learning adaptive weights. Simulate risk-free in SIM mode, then optionally go LIVE with biometric-gated session keys — your keys never leave the device. Daily loss caps, slippage guards, 24h expiring session wallet; DEX trades take a 10% performance fee on net profit only.
-
-- [Google Play](https://play.google.com/store/apps/details?id=com.stealthlynk.paceseeker) · [App Store — vote for iOS](https://stealthlynk.io/#paceseeker) · Solana Mobile dApp Store (`com.stealthlynk.paceseeker`)
-
-### Blipp — Released
-<img src="images/logo_blipp.png" alt="Blipp" width="64">
-
-A voice companion that runs entirely on your phone: on-device language model (Qwen), offline Whisper speech recognition, and Kokoro/Piper voices — recognition, reasoning and speech synthesis all happen on-device. Wake/sleep phrases, multilingual replies, barge-in interruptions, voice tools (weather, web search, apps, alarms, calling), and a changeable avatar. Cloud models (OpenAI, Anthropic, Gemini and more) are strictly opt-in bring-your-own-key. Optional Solana wallet connect via Mobile Wallet Adapter; your avatar can be published as a cNFT you own — always behind explicit confirmation.
-
-- [Google Play](https://play.google.com/store/apps/details?id=ai.blipp) · [App Store — vote for iOS](https://stealthlynk.io/#blipp) · Solana Mobile dApp Store (`ai.blipp.solana`)
-
-### YieldLynk — Coming Soon
-<img src="images/logo_yieldlynk.png" alt="YieldLynk" width="64">
-
-Self-custodial Solana yield orchestration. Answer five questions, get an audited allocation plan across staking and lending — liquid staking (JitoSOL, mSOL, JupSOL, INF), native validator delegation, farm-free Kamino Earn vaults, and guarded leverage loops with LTV caps and auto-deleverage. Every route is verified before signing; deploy through your own wallet or a biometric-gated session vault — your keys never leave the device.
-
-- Google Play — coming soon (`com.stealthlynk.yieldlynk`) · [App Store — coming soon](https://stealthlynk.io/#products) · Solana Mobile dApp Store — coming soon (`com.stealthlynk.yieldlynk`)
-
-> One paid plan in any StealthLynk app covers them all on your linked account — a Blipp One subscription unlocks PaceSeeker, YieldLynk and a 100 GB PhotoLynk plan. Same 7-day trial, 3-day grace, and time-stacking rules everywhere.
-
-**PhotoLynk Server / Desktop Tray** — self-hosted backup server on your local network — Pi, NAS, or desktop. Public bundle: [`Server-Public`](https://github.com/viktorvishyn369/Server-Public)
-
-## Security model
-
-- **Zero-knowledge storage** — media encrypted on-device before upload; the
-  server never sees plaintext or keys
-- **On-device keys** — certificates, wallets and NFT transfers signed locally;
-  private keys never leave the device
-- **User-owned NFTs** — cNFTs mint to the user's wallet; the service pays
-  minting fees but never holds ownership
-- **Local-first** — apps keep working offline and reconcile when connectivity
-  returns; designed for restarts, failover and flaky networks
-- **Tamper-evident** — SHA-256 fingerprints, RFC 3161 timestamps and C2PA
-  manifests detect any modification
-
-## Repositories
-
-| Repo | Visibility | Purpose |
-|---|---|---|
-| [`Server-Public`](https://github.com/viktorvishyn369/Server-Public) | public | Self-host bundle: desktop tray, public pages, policy documents |
-| [`PhotoLynk-PoC-v1`](https://github.com/viktorvishyn369/PhotoLynk-PoC-v1) | public | Proof-of-concept snapshot — hosts the desktop **releases** |
-| [`stealthlynk-website`](https://github.com/viktorvishyn369/stealthlynk-website) | public | Company website source |
-| [`viktorvishyn369.github.io`](https://github.com/viktorvishyn369/viktorvishyn369.github.io) | public | Signed remote-config mirror |
-| `Server`, `PhotoLynk`, `PaceSeeker`, `Blipp`, `YieldLynk`, `nft-service`, `stealthlynk-ops`, `photolynk-state` | private | Production codebase |
-
-## Links
-
-- Website: [stealthlynk.io](https://stealthlynk.io)
-- Pages: [viktorvishyn369.github.io](https://viktorvishyn369.github.io)
-
----
+<details>
+<summary><strong>PhotoLynk guide</strong> — quick start, install, security, formats &amp; troubleshooting</summary>
 
 ## PhotoLynk — Encrypted photo & video backup. Local server or StealthCloud. Android · iOS · Desktop.
 
@@ -735,3 +683,58 @@ This project is licensed under CC BY-NC-ND 4.0. Pull requests may be accepted at
 ---
 
 **PhotoLynk** - Your photos, your server, your privacy.
+
+</details>
+
+### PaceSeeker — Released
+<img src="images/logo_paceseeker.png" alt="PaceSeeker" width="64">
+
+Self-custodial auto-trading for Solana, built for Solana Mobile. Three strategies: **DEX arbitrage** (Raydium, Orca, Meteora via Jupiter), **CEX arbitrage** across 7 exchanges, and a **DCA AI** with 37 indicators, a daily macro overlay, and self-learning adaptive weights. Simulate risk-free in SIM mode, then optionally go LIVE with biometric-gated session keys — your keys never leave the device. Daily loss caps, slippage guards, 24h expiring session wallet; DEX trades take a 10% performance fee on net profit only.
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.stealthlynk.paceseeker) · [App Store — vote for iOS](https://stealthlynk.io/#paceseeker) · Solana Mobile dApp Store (`com.stealthlynk.paceseeker`)
+
+### Blipp — Released
+<img src="images/logo_blipp.png" alt="Blipp" width="64">
+
+A voice companion that runs entirely on your phone: on-device language model (Qwen), offline Whisper speech recognition, and Kokoro/Piper voices — recognition, reasoning and speech synthesis all happen on-device. Wake/sleep phrases, multilingual replies, barge-in interruptions, voice tools (weather, web search, apps, alarms, calling), and a changeable avatar. Cloud models (OpenAI, Anthropic, Gemini and more) are strictly opt-in bring-your-own-key. Optional Solana wallet connect via Mobile Wallet Adapter; your avatar can be published as a cNFT you own — always behind explicit confirmation.
+
+- [Google Play](https://play.google.com/store/apps/details?id=ai.blipp) · [App Store — vote for iOS](https://stealthlynk.io/#blipp) · Solana Mobile dApp Store (`ai.blipp.solana`)
+
+### YieldLynk — Coming Soon
+<img src="images/logo_yieldlynk.png" alt="YieldLynk" width="64">
+
+Self-custodial Solana yield orchestration. Answer five questions, get an audited allocation plan across staking and lending — liquid staking (JitoSOL, mSOL, JupSOL, INF), native validator delegation, farm-free Kamino Earn vaults, and guarded leverage loops with LTV caps and auto-deleverage. Every route is verified before signing; deploy through your own wallet or a biometric-gated session vault — your keys never leave the device.
+
+- Google Play — coming soon (`com.stealthlynk.yieldlynk`) · [App Store — coming soon](https://stealthlynk.io/#products) · Solana Mobile dApp Store — coming soon (`com.stealthlynk.yieldlynk`)
+
+> One paid plan in any StealthLynk app covers them all on your linked account — a Blipp One subscription unlocks PaceSeeker, YieldLynk and a 100 GB PhotoLynk plan. Same 7-day trial, 3-day grace, and time-stacking rules everywhere.
+
+**PhotoLynk Server / Desktop Tray** — self-hosted backup server on your local network — Pi, NAS, or desktop. Public bundle: [`Server-Public`](https://github.com/viktorvishyn369/Server-Public)
+
+## Security model
+
+- **Zero-knowledge storage** — media encrypted on-device before upload; the
+  server never sees plaintext or keys
+- **On-device keys** — certificates, wallets and NFT transfers signed locally;
+  private keys never leave the device
+- **User-owned NFTs** — cNFTs mint to the user's wallet; the service pays
+  minting fees but never holds ownership
+- **Local-first** — apps keep working offline and reconcile when connectivity
+  returns; designed for restarts, failover and flaky networks
+- **Tamper-evident** — SHA-256 fingerprints, RFC 3161 timestamps and C2PA
+  manifests detect any modification
+
+## Repositories
+
+| Repo | Visibility | Purpose |
+|---|---|---|
+| [`Server-Public`](https://github.com/viktorvishyn369/Server-Public) | public | Self-host bundle: desktop tray, public pages, policy documents |
+| [`PhotoLynk-PoC-v1`](https://github.com/viktorvishyn369/PhotoLynk-PoC-v1) | public | Proof-of-concept snapshot — hosts the desktop **releases** |
+| [`stealthlynk-website`](https://github.com/viktorvishyn369/stealthlynk-website) | public | Company website source |
+| [`viktorvishyn369.github.io`](https://github.com/viktorvishyn369/viktorvishyn369.github.io) | public | Signed remote-config mirror |
+| `Server`, `PhotoLynk`, `PaceSeeker`, `Blipp`, `YieldLynk`, `nft-service`, `stealthlynk-ops`, `photolynk-state` | private | Production codebase |
+
+## Links
+
+- Website: [stealthlynk.io](https://stealthlynk.io)
+- Pages: [viktorvishyn369.github.io](https://viktorvishyn369.github.io)
