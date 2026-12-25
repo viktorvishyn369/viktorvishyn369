@@ -703,7 +703,7 @@ A voice companion that runs entirely on your phone: on-device language model (Qw
 ### YieldLynk — Coming Soon
 <img src="images/logo_yieldlynk.png" alt="YieldLynk" width="64">
 
-Self-custodial Solana yield orchestration. Answer five questions, get an audited allocation plan across 18+ verified routes — 10 liquid-staking tokens, restaking tokens, guarded leverage loops with LTV caps and auto-deleverage, farm-free Kamino Earn vaults, and native validator delegation, with new Sanctum LSTs discovered live. Every route is verified before signing; deploy through your own wallet or a biometric-gated session vault — your keys never leave the device.
+Self-custodial Solana yield orchestration. Answer five questions, get an audited allocation plan across 18+ verified routes — 10 liquid-staking tokens, restaking tokens, stablecoin lending vaults (Kamino Earn — USDC, USDG, and more), guarded leverage loops with LTV caps and auto-deleverage, and native validator delegation, with new Sanctum LSTs discovered live. Every route is verified before signing; deploy through your own wallet or a biometric-gated session vault — your keys never leave the device.
 
 - Google Play — coming soon (`com.stealthlynk.yieldlynk`) · [App Store — vote for iOS](https://stealthlynk.io/#products) · Solana Mobile dApp Store — coming soon (`com.stealthlynk.yieldlynk`)
 
