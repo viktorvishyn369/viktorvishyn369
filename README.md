@@ -532,15 +532,16 @@ If a file has no EXIF data, the EXIF-based proof fields are omitted or shown as 
 
 ## Subscription Plans (on-chain)
 
-All purchases are paid from your Solana wallet in SOL, USDC, or SKR and settled on-chain — no platform billing, no auto-renewal. Every new device gets a one-time 7-day free trial, and every entitlement carries a 3-day grace tail; purchases and earned weeks always stack on your remaining term.
+All purchases are paid from your Solana wallet in SOL or SKR (SKR gets 50% off subscriptions) and settled on-chain — no platform billing, no auto-renewal. Every new account gets a one-time 7-day free trial, and every entitlement carries a 10-day grace tail; purchases and earned weeks always stack on your remaining term.
 
-- **100 GB** — $1.75/mo
+- **100 GB** — $1.00/mo
 - **200 GB** — $2.45/mo
+- **400 GB** — $3.99/mo
 - **1 TB** — $7.99/mo
-- **Premium** — $49.99 one-time: 1 TB for a year, plus 100 free Web3 Album mints (then $0.01 USDC per mint, up to 10,000 — covers all on-chain expenses)
+- **Premium** — $35 one-time: 1 TB for a year, plus 100 free Web3 Album mints (then $0.01 USDC per mint, up to 10,000 — covers all on-chain expenses)
 - **Free weekly promo** — post one promo per week from the plan sheet for 7 days of access on every linked app
 
-Every paid plan is an ecosystem plan: it also unlocks PaceSeeker and Blipp on your linked StealthLynk account at equivalent value.
+Plans from 200 GB up are ecosystem plans: they also unlock PaceSeeker and Blipp on your linked StealthLynk account at equivalent value.
 
 ## Build Requirements (for building from source)
 - Node.js 20 LTS
@@ -689,14 +690,14 @@ This project is licensed under CC BY-NC-ND 4.0. Pull requests may be accepted at
 ### PaceSeeker — Released
 <img src="images/logo_paceseeker.png" alt="PaceSeeker" width="64">
 
-Self-custodial auto-trading for Solana, built for Solana Mobile. Three strategies: **DEX arbitrage** (Raydium, Orca, Meteora via Jupiter), **CEX arbitrage** across 7 exchanges, and a **DCA AI** with 37 indicators, a daily macro overlay, and self-learning adaptive weights. Simulate risk-free in SIM mode, then optionally go LIVE with biometric-gated session keys — your keys never leave the device. Daily loss caps, slippage guards, 24h expiring session wallet; DEX trades take a 10% performance fee on net profit only.
+Self-custodial auto-trading for Solana, built for Solana Mobile. Three strategies: **DEX arbitrage** (cross-pool spreads routed through Jupiter), **CEX arbitrage** across 7 exchanges (Bybit, OKX, MEXC, Gate.io, KuCoin, Bitget, BingX), and a **DCA engine** with breakout, mean-reversion and momentum modes plus a self-learning 37-indicator AI across three timeframes and a daily macro overlay — trading for USDC gains. Simulate risk-free in SIM mode, then optionally go LIVE with biometric-gated session keys — your keys never leave the device. Daily loss caps, consecutive-loss halts, 1% slippage guard, revocable session wallet; a 10% performance fee applies to profitable DEX &amp; CEX trades (DEX waived for subscribers; SIM always free). $2.45/mo ($1.75 promo) in SOL, USDC, USDT or SKR — 7-day trial, 3-day grace.
 
 - [Google Play](https://play.google.com/store/apps/details?id=com.stealthlynk.paceseeker) · [App Store — vote for iOS](https://stealthlynk.io/#paceseeker) · Solana Mobile dApp Store (`com.stealthlynk.paceseeker`)
 
 ### Blipp — Released
 <img src="images/logo_blipp.png" alt="Blipp" width="64">
 
-A voice companion that runs entirely on your phone: on-device language model (Qwen), offline Whisper speech recognition, and Kokoro/Piper voices — recognition, reasoning and speech synthesis all happen on-device. Wake/sleep phrases, multilingual replies, barge-in interruptions, voice tools (weather, web search, apps, alarms, calling), and a changeable avatar. Cloud models (OpenAI, Anthropic, Gemini and more) are strictly opt-in bring-your-own-key. Optional Solana wallet connect via Mobile Wallet Adapter; your avatar can be published as a cNFT you own — always behind explicit confirmation.
+A voice companion that runs entirely on your phone: downloadable on-device LLM packs (Gemma 4, Qwen, Phi-4), offline Whisper speech recognition, and Supertonic neural voices in 31 languages — recognition, reasoning and speech synthesis all happen on-device. Wake/sleep phrases, multilingual replies, barge-in interruptions, voice tools (weather, web search, emergency numbers, date &amp; time, memory, voice switching), and a changeable avatar. Cloud models (OpenAI, Anthropic, Gemini, Groq, xAI, OpenRouter, Together, Mistral) are strictly opt-in bring-your-own-key. Optional Solana wallet connect via Mobile Wallet Adapter; your avatar can be published as a cNFT you own — always behind explicit confirmation.
 
 - [Google Play](https://play.google.com/store/apps/details?id=ai.blipp) · [App Store — vote for iOS](https://stealthlynk.io/#blipp) · Solana Mobile dApp Store (`ai.blipp.solana`)
 
@@ -707,7 +708,7 @@ Self-custodial Solana yield orchestration. Answer five questions, get an audited
 
 - Google Play — coming soon (`com.stealthlynk.yieldlynk`) · [App Store — vote for iOS](https://stealthlynk.io/#products) · Solana Mobile dApp Store — coming soon (`com.stealthlynk.yieldlynk`)
 
-> One paid plan in any StealthLynk app covers them all on your linked account — a Blipp One subscription unlocks PaceSeeker, YieldLynk and a 100 GB PhotoLynk plan. Same 7-day trial, 3-day grace, and time-stacking rules everywhere.
+> One paid plan in any StealthLynk app covers them all on your linked account — a Blipp One subscription unlocks PaceSeeker, YieldLynk and a 100 GB PhotoLynk plan. Same 7-day trial and time-stacking rules everywhere; grace is 10 days on PhotoLynk, 3 days on the trading and voice apps.
 
 **PhotoLynk Server / Desktop Tray** — self-hosted backup server on your local network — Pi, NAS, or desktop. Public bundle: [`Server-Public`](https://github.com/viktorvishyn369/Server-Public)
 
